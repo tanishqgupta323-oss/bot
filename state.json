@@ -17,6 +17,14 @@
       "title": "OPEC Meetings"
     },
     {
+      "country": "EUR",
+      "date": "2026-11-29T06:15:00-05:00",
+      "forecast": "",
+      "impact": "Medium",
+      "previous": "",
+      "title": "Spanish Parliamentary Election"
+    },
+    {
       "country": "JPY",
       "date": "2026-11-29T18:50:00-05:00",
       "forecast": "2.0%",
@@ -283,7 +291,7 @@
     {
       "country": "CHF",
       "date": "2026-12-01T02:30:00-05:00",
-      "forecast": "1.3%",
+      "forecast": "1.8%",
       "impact": "Low",
       "previous": "1.6%",
       "title": "Retail Sales y/y"
@@ -307,7 +315,7 @@
     {
       "country": "CHF",
       "date": "2026-12-01T03:30:00-05:00",
-      "forecast": "56.4",
+      "forecast": "56.2",
       "impact": "Low",
       "previous": "56.7",
       "title": "Manufacturing PMI"
@@ -315,7 +323,7 @@
     {
       "country": "EUR",
       "date": "2026-12-01T03:45:00-05:00",
-      "forecast": "49.9",
+      "forecast": "50.0",
       "impact": "Low",
       "previous": "49.4",
       "title": "Italian Manufacturing PMI"
@@ -323,7 +331,7 @@
     {
       "country": "EUR",
       "date": "2026-12-01T03:50:00-05:00",
-      "forecast": "48.0",
+      "forecast": "47.9",
       "impact": "Low",
       "previous": "47.9",
       "title": "French Final Manufacturing PMI"
@@ -403,7 +411,7 @@
     {
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
-      "forecast": "55.2",
+      "forecast": "55.0",
       "impact": "Medium",
       "previous": "55.5",
       "title": "ISM Manufacturing PMI"
@@ -411,7 +419,7 @@
     {
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
-      "forecast": "7.49M",
+      "forecast": "7.44M",
       "impact": "Medium",
       "previous": "7.52M",
       "title": "JOLTS Job Openings"
@@ -419,7 +427,7 @@
     {
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
-      "forecast": "0.8%",
+      "forecast": "0.7%",
       "impact": "Low",
       "previous": "-1.9%",
       "title": "Construction Spending m/m"
@@ -435,7 +443,7 @@
     {
       "country": "USD",
       "date": "2026-12-01T10:00:00-05:00",
-      "forecast": "71.1",
+      "forecast": "71.4",
       "impact": "Low",
       "previous": "75.2",
       "title": "ISM Manufacturing Prices"
@@ -451,7 +459,7 @@
     {
       "country": "USD",
       "date": "2026-12-01T10:15:00-05:00",
-      "forecast": "15.7M",
+      "forecast": "15.8M",
       "impact": "Low",
       "previous": "15.5M",
       "title": "Omdia Total Vehicle Sales"
@@ -483,7 +491,7 @@
     {
       "country": "NZD",
       "date": "2026-12-01T16:45:00-05:00",
-      "forecast": "3.5%",
+      "forecast": "3.1%",
       "impact": "Low",
       "previous": "-9.0%",
       "title": "Overseas Trade Index q/q"
@@ -507,7 +515,7 @@
     {
       "country": "JPY",
       "date": "2026-12-02T00:00:00-05:00",
-      "forecast": "34.7",
+      "forecast": "34.6",
       "impact": "Low",
       "previous": "35.0",
       "title": "Consumer Confidence"
@@ -515,7 +523,7 @@
     {
       "country": "CHF",
       "date": "2026-12-02T02:30:00-05:00",
-      "forecast": "-0.3%",
+      "forecast": "-0.2%",
       "impact": "High",
       "previous": "0.2%",
       "title": "CPI m/m"
@@ -531,7 +539,7 @@
     {
       "country": "EUR",
       "date": "2026-12-02T03:00:00-05:00",
-      "forecast": "-4.8K",
+      "forecast": "14.2K",
       "impact": "Low",
       "previous": "43.1K",
       "title": "Spanish Unemployment Change"
@@ -595,7 +603,7 @@
     {
       "country": "AUD",
       "date": "2026-12-02T19:30:00-05:00",
-      "forecast": "1.52B",
+      "forecast": "1.55B",
       "impact": "Low",
       "previous": "2.83B",
       "title": "Goods Trade Balance"
@@ -603,7 +611,7 @@
     {
       "country": "CNY",
       "date": "2026-12-02T20:45:00-05:00",
-      "forecast": "50.5",
+      "forecast": "50.7",
       "impact": "Low",
       "previous": "50.8",
       "title": "RatingDog Services PMI"
@@ -619,7 +627,7 @@
     {
       "country": "EUR",
       "date": "2026-12-03T03:15:00-05:00",
-      "forecast": "56.0",
+      "forecast": "56.1",
       "impact": "Low",
       "previous": "57.2",
       "title": "Spanish Services PMI"
@@ -627,7 +635,7 @@
     {
       "country": "EUR",
       "date": "2026-12-03T03:45:00-05:00",
-      "forecast": "51.6",
+      "forecast": "51.8",
       "impact": "Low",
       "previous": "52.0",
       "title": "Italian Services PMI"
@@ -675,7 +683,7 @@
     {
       "country": "EUR",
       "date": "2026-12-03T05:00:00-05:00",
-      "forecast": "1.4%",
+      "forecast": "1.5%",
       "impact": "Low",
       "previous": "2.5%",
       "title": "PPI m/m"
@@ -699,7 +707,7 @@
     {
       "country": "CAD",
       "date": "2026-12-03T08:30:00-05:00",
-      "forecast": "1.1%",
+      "forecast": "-0.3%",
       "impact": "Low",
       "previous": "1.0%",
       "title": "Labor Productivity q/q"
@@ -707,7 +715,7 @@
     {
       "country": "USD",
       "date": "2026-12-03T08:30:00-05:00",
-      "forecast": "188K",
+      "forecast": "190K",
       "impact": "Low",
       "previous": "189K",
       "title": "Unemployment Claims"
@@ -715,7 +723,7 @@
     {
       "country": "USD",
       "date": "2026-12-03T09:45:00-05:00",
-      "forecast": "54.7",
+      "forecast": "54.8",
       "impact": "Low",
       "previous": "54.7",
       "title": "Final Services PMI"
@@ -747,7 +755,7 @@
     {
       "country": "EUR",
       "date": "2026-12-04T02:45:00-05:00",
-      "forecast": "0.3%",
+      "forecast": "0.2%",
       "impact": "Low",
       "previous": "-0.5%",
       "title": "French Industrial Production m/m"
@@ -755,7 +763,7 @@
     {
       "country": "GBP",
       "date": "2026-12-04T04:30:00-05:00",
-      "forecast": "44.3",
+      "forecast": "44.2",
       "impact": "Low",
       "previous": "43.6",
       "title": "Construction PMI"
@@ -771,7 +779,7 @@
     {
       "country": "EUR",
       "date": "2026-12-04T05:00:00-05:00",
-      "forecast": "0.4%",
+      "forecast": "0.3%",
       "impact": "Low",
       "previous": "-0.7%",
       "title": "Retail Sales m/m"
@@ -779,7 +787,7 @@
     {
       "country": "CAD",
       "date": "2026-12-04T08:30:00-05:00",
-      "forecast": "20.3K",
+      "forecast": "19.2K",
       "impact": "High",
       "previous": "-4.7K",
       "title": "Employment Change"
@@ -803,7 +811,7 @@
     {
       "country": "USD",
       "date": "2026-12-04T08:30:00-05:00",
-      "forecast": "92K",
+      "forecast": "94K",
       "impact": "High",
       "previous": "165K",
       "title": "Non-Farm Employment Change"
@@ -835,7 +843,7 @@
     {
       "country": "USD",
       "date": "2026-12-04T10:00:00-05:00",
-      "forecast": "53.1",
+      "forecast": "53.4",
       "impact": "Medium",
       "previous": "51.0",
       "title": "Prelim UoM Consumer Sentiment"
@@ -849,7 +857,7 @@
       "title": "Prelim UoM Inflation Expectations"
     }
   ],
-  "fetched_at": "2026-11-30T18:50:45.489495+00:00",
+  "fetched_at": "2026-11-30T21:50:46.296683+00:00",
   "sent": [],
   "version": 3
 }
