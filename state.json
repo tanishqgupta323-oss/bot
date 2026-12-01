@@ -587,7 +587,7 @@
     {
       "country": "USD",
       "date": "2026-12-02T10:30:00-05:00",
-      "forecast": "0.3M",
+      "forecast": "1.0M",
       "impact": "Low",
       "previous": "1.1M",
       "title": "Crude Oil Inventories"
@@ -715,7 +715,7 @@
     {
       "country": "USD",
       "date": "2026-12-03T08:30:00-05:00",
-      "forecast": "190K",
+      "forecast": "192K",
       "impact": "Low",
       "previous": "189K",
       "title": "Unemployment Claims"
@@ -723,7 +723,7 @@
     {
       "country": "USD",
       "date": "2026-12-03T09:45:00-05:00",
-      "forecast": "54.8",
+      "forecast": "54.7",
       "impact": "Low",
       "previous": "54.7",
       "title": "Final Services PMI"
@@ -747,7 +747,7 @@
     {
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
-      "forecast": "",
+      "forecast": "-21B",
       "impact": "Low",
       "previous": "-24B",
       "title": "Natural Gas Storage"
@@ -811,7 +811,7 @@
     {
       "country": "USD",
       "date": "2026-12-04T08:30:00-05:00",
-      "forecast": "94K",
+      "forecast": "92K",
       "impact": "High",
       "previous": "165K",
       "title": "Non-Farm Employment Change"
@@ -857,7 +857,7 @@
       "title": "Prelim UoM Inflation Expectations"
     }
   ],
-  "fetched_at": "2026-12-01T19:15:45.570962+00:00",
+  "fetched_at": "2026-12-01T22:15:46.994077+00:00",
   "sent": [],
   "version": 3
 }
