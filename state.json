@@ -393,6 +393,14 @@
       "title": "MPC Member Breeden Speaks"
     },
     {
+      "country": "NZD",
+      "date": "2026-12-01T09:13:00-05:00",
+      "forecast": "",
+      "impact": "Low",
+      "previous": "0.0%",
+      "title": "GDT Price Index"
+    },
+    {
       "country": "CAD",
       "date": "2026-12-01T09:30:00-05:00",
       "forecast": "",
@@ -450,7 +458,7 @@
     },
     {
       "country": "USD",
-      "date": "2026-12-01T10:10:00-05:00",
+      "date": "2026-12-01T10:02:00-05:00",
       "forecast": "49.3",
       "impact": "Low",
       "previous": "48.5",
@@ -463,14 +471,6 @@
       "impact": "Low",
       "previous": "15.5M",
       "title": "Omdia Total Vehicle Sales"
-    },
-    {
-      "country": "NZD",
-      "date": "2026-12-01T10:50:00-05:00",
-      "forecast": "",
-      "impact": "Low",
-      "previous": "0.0%",
-      "title": "GDT Price Index"
     },
     {
       "country": "USD",
@@ -587,7 +587,7 @@
     {
       "country": "USD",
       "date": "2026-12-02T10:30:00-05:00",
-      "forecast": "",
+      "forecast": "0.3M",
       "impact": "Low",
       "previous": "1.1M",
       "title": "Crude Oil Inventories"
@@ -857,7 +857,7 @@
       "title": "Prelim UoM Inflation Expectations"
     }
   ],
-  "fetched_at": "2026-12-01T13:10:45.506291+00:00",
+  "fetched_at": "2026-12-01T16:10:48.011281+00:00",
   "sent": [],
   "version": 3
 }
