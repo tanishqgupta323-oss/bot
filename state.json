@@ -747,7 +747,7 @@
     {
       "country": "USD",
       "date": "2026-12-03T10:30:00-05:00",
-      "forecast": "-21B",
+      "forecast": "-22B",
       "impact": "Low",
       "previous": "-24B",
       "title": "Natural Gas Storage"
@@ -857,7 +857,7 @@
       "title": "Prelim UoM Inflation Expectations"
     }
   ],
-  "fetched_at": "2026-12-02T16:31:03.880453+00:00",
+  "fetched_at": "2026-12-02T19:35:44.011137+00:00",
   "sent": [],
   "version": 3
 }
