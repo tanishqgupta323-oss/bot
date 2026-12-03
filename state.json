@@ -689,14 +689,6 @@
       "title": "PPI m/m"
     },
     {
-      "country": "EUR",
-      "date": "2026-12-03T05:18:00-05:00",
-      "forecast": "",
-      "impact": "Low",
-      "previous": "",
-      "title": "French 10-y Bond Auction"
-    },
-    {
       "country": "USD",
       "date": "2026-12-03T05:30:00-05:00",
       "forecast": "",
@@ -857,7 +849,7 @@
       "title": "Prelim UoM Inflation Expectations"
     }
   ],
-  "fetched_at": "2026-12-03T07:55:37.717987+00:00",
+  "fetched_at": "2026-12-03T11:01:32.780718+00:00",
   "sent": [],
   "version": 3
 }
