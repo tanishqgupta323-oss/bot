@@ -2,18 +2,18 @@
   "calendar_raw": [
     {
       "country": "AUD",
-      "date": "2026-12-06T19:35:00-05:00",
+      "date": "2026-12-06T19:29:00-05:00",
       "forecast": "",
       "impact": "Low",
-      "previous": "",
+      "previous": "2.2%",
       "title": "ANZ Job Advertisements m/m"
     },
     {
       "country": "AUD",
-      "date": "2026-12-06T19:40:00-05:00",
+      "date": "2026-12-06T19:30:00-05:00",
       "forecast": "",
       "impact": "Low",
-      "previous": "2.2%",
+      "previous": "4.1%",
       "title": "ANZ Job Advertisements m/m"
     },
     {
@@ -825,7 +825,7 @@
       "title": "FOMC Member Cook Speaks"
     }
   ],
-  "fetched_at": "2026-12-07T00:31:01.284473+00:00",
+  "fetched_at": "2026-12-07T03:31:11.266117+00:00",
   "sent": [
     "NFP|2026-12-04T13:30:00+00:00|10",
     "NFP|2026-12-04T13:30:00+00:00|3",
