@@ -491,7 +491,7 @@
     {
       "country": "USD",
       "date": "2026-12-09T10:30:00-05:00",
-      "forecast": "",
+      "forecast": "1.5M",
       "impact": "Low",
       "previous": "3.3M",
       "title": "Crude Oil Inventories"
@@ -841,7 +841,7 @@
       "title": "FOMC Member Cook Speaks"
     }
   ],
-  "fetched_at": "2026-12-08T16:10:44.724944+00:00",
+  "fetched_at": "2026-12-08T19:15:44.517991+00:00",
   "sent": [
     "NFP|2026-12-04T13:30:00+00:00|10",
     "NFP|2026-12-04T13:30:00+00:00|3",
