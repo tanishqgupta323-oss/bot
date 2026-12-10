@@ -673,20 +673,20 @@
       "title": "Federal Budget Balance"
     },
     {
+      "country": "AUD",
+      "date": "2026-12-10T16:30:00-05:00",
+      "forecast": "",
+      "impact": "Low",
+      "previous": "",
+      "title": "Mid-Year Economic and Fiscal Outlook"
+    },
+    {
       "country": "NZD",
       "date": "2026-12-10T16:30:00-05:00",
       "forecast": "",
       "impact": "Low",
       "previous": "54.9",
       "title": "BusinessNZ Manufacturing Index"
-    },
-    {
-      "country": "AUD",
-      "date": "2026-12-10T19:03:00-05:00",
-      "forecast": "",
-      "impact": "Low",
-      "previous": "",
-      "title": "Mid-Year Economic and Fiscal Outlook"
     },
     {
       "country": "GBP",
@@ -841,7 +841,7 @@
       "title": "FOMC Member Cook Speaks"
     }
   ],
-  "fetched_at": "2026-12-10T22:50:47.660493+00:00",
+  "fetched_at": "2026-12-10T23:50:57.639750+00:00",
   "sent": [
     "CPI|2026-12-10T13:30:00+00:00|10",
     "CPI|2026-12-10T13:30:00+00:00|3",
