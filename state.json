@@ -601,22 +601,6 @@
       "title": "SNB Press Conference"
     },
     {
-      "country": "CNY",
-      "date": "2026-12-10T04:03:00-05:00",
-      "forecast": "7.1%",
-      "impact": "Low",
-      "previous": "7.1%",
-      "title": "M2 Money Supply y/y"
-    },
-    {
-      "country": "CNY",
-      "date": "2026-12-10T04:03:00-05:00",
-      "forecast": "220B",
-      "impact": "Low",
-      "previous": "-100B",
-      "title": "New Loans"
-    },
-    {
       "country": "EUR",
       "date": "2026-12-10T05:15:00-05:00",
       "forecast": "",
@@ -769,6 +753,22 @@
       "title": "Italian Industrial Production m/m"
     },
     {
+      "country": "CNY",
+      "date": "2026-12-11T04:03:00-05:00",
+      "forecast": "7.1%",
+      "impact": "Low",
+      "previous": "7.1%",
+      "title": "M2 Money Supply y/y"
+    },
+    {
+      "country": "CNY",
+      "date": "2026-12-11T04:03:00-05:00",
+      "forecast": "220B",
+      "impact": "Low",
+      "previous": "-100B",
+      "title": "New Loans"
+    },
+    {
       "country": "GBP",
       "date": "2026-12-11T04:30:00-05:00",
       "forecast": "",
@@ -841,7 +841,7 @@
       "title": "FOMC Member Cook Speaks"
     }
   ],
-  "fetched_at": "2026-12-10T07:40:45.092521+00:00",
+  "fetched_at": "2026-12-10T10:40:52.141893+00:00",
   "sent": [
     "FOMC|2026-12-09T19:00:00+00:00|10",
     "FOMC|2026-12-09T19:00:00+00:00|3",
