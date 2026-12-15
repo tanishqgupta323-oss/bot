@@ -321,20 +321,20 @@
       "title": "Empire State Manufacturing Index"
     },
     {
+      "country": "NZD",
+      "date": "2026-12-15T09:13:00-05:00",
+      "forecast": "",
+      "impact": "Low",
+      "previous": "-3.6%",
+      "title": "GDT Price Index"
+    },
+    {
       "country": "USD",
       "date": "2026-12-15T10:00:00-05:00",
       "forecast": "",
       "impact": "Low",
       "previous": "",
       "title": "FOMC Member Bowman Speaks"
-    },
-    {
-      "country": "NZD",
-      "date": "2026-12-15T10:50:00-05:00",
-      "forecast": "",
-      "impact": "Low",
-      "previous": "-3.6%",
-      "title": "GDT Price Index"
     },
     {
       "country": "All",
@@ -1049,7 +1049,7 @@
       "title": "CB Leading Index m/m"
     }
   ],
-  "fetched_at": "2026-12-15T14:35:33.602938+00:00",
+  "fetched_at": "2026-12-15T15:35:34.680579+00:00",
   "sent": [
     "CPI|2026-12-10T13:30:00+00:00|10",
     "CPI|2026-12-10T13:30:00+00:00|3",
