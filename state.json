@@ -74,6 +74,14 @@
     },
     {
       "country": "USD",
+      "date": "2026-12-28T09:30:00-05:00",
+      "forecast": "",
+      "impact": "Medium",
+      "previous": "",
+      "title": "President Trump Speaks"
+    },
+    {
+      "country": "USD",
       "date": "2026-12-29T09:00:00-05:00",
       "forecast": "0.1%",
       "impact": "Low",
@@ -297,7 +305,7 @@
       "title": "Bank Holiday"
     }
   ],
-  "fetched_at": "2026-12-28T13:31:14.188111+00:00",
+  "fetched_at": "2026-12-28T14:31:17.684366+00:00",
   "sent": [
     "CPI|2026-12-10T13:30:00+00:00|10",
     "CPI|2026-12-10T13:30:00+00:00|3",
